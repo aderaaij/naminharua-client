@@ -1,0 +1,28 @@
+{
+  "name": "naminharua-client",
+  "version": "0.1.0",
+  "description": "Reverse-engineered client for Lisbon's Na Minha Rua LX occurrence-reporting portal",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "nmr": "./dist/cli.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "nmr": "node --env-file-if-exists=.env src/cli.ts",
+    "test": "node --env-file-if-exists=.env --test test/*.test.ts",
+    "docs:categories": "node --env-file-if-exists=.env scripts/gen-categories.ts",
+    "typecheck": "tsc -p tsconfig.check.json"
+  },
+  "dependencies": {
+    "proj4": "^2.19.10"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "@types/proj4": "^2.5.6",
+    "typescript": "^5.9.3"
+  }
+}

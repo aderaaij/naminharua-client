@@ -1,0 +1,760 @@
+{
+  "captured": "2026 web portal, Chrome devtools HAR. Location-identifying values have been replaced with synthetic ones; field names, structure and the documented quirks are as captured.",
+  "base": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2",
+  "verified_submission": {
+    "_note": "A submission built by this client returned 201 with this shape. The real number and id are withheld; they identify a reporter and a location.",
+    "numero": "OCO/00000/2000",
+    "id": 1000000
+  },
+  "areas_ocorrencia": [
+    {
+      "id": 30,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/30",
+      "descricao": "Animais em ambiente urbano"
+    },
+    {
+      "id": 14,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/14",
+      "descricao": "Árvores e Espaços Verdes"
+    },
+    {
+      "id": 34,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/34",
+      "descricao": "Equipamentos Municipais - Cultura"
+    },
+    {
+      "id": 15,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/15",
+      "descricao": "Equipamentos Municipais - Desporto"
+    },
+    {
+      "id": 35,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/35",
+      "descricao": "Equipamentos Municipais - Educação"
+    },
+    {
+      "id": 12,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/12",
+      "descricao": "Estradas e Ciclovias"
+    },
+    {
+      "id": 28,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/28",
+      "descricao": "Habitação Municipal"
+    },
+    {
+      "id": 10,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/10",
+      "descricao": "Higiene Urbana"
+    },
+    {
+      "id": 11,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/11",
+      "descricao": "Iluminação Pública"
+    },
+    {
+      "id": 5,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/5",
+      "descricao": "Passeios e Acessibilidades"
+    },
+    {
+      "id": 21,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/21",
+      "descricao": "Saneamento"
+    },
+    {
+      "id": 16,
+      "url": "https://naminharualx.cm-lisboa.pt/gopiv2/naminharuav2/areas-ocorrencia/16",
+      "descricao": "Segurança Pública e Ruído"
+    }
+  ],
+  "tipos_ocorrencia_area_10_sample": [
+    {
+      "id": 419,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Alteração da periodicidade da recolha de ecoponto ou vidrão"
+    },
+    {
+      "id": 54,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Arranjo de papeleiras"
+    },
+    {
+      "id": 447,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Contentor coletivo (4 rodas) fora do local"
+    },
+    {
+      "id": 446,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Contentor de pequena capacidade (2 rodas) abandonado na via"
+    },
+    {
+      "id": 972,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Contentor de pequena capacidade (2 rodas) desaparecido"
+    },
+    {
+      "id": 53,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Contentores de resíduos danificados"
+    },
+    {
+      "id": 452,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Contentores na via pública fora do horário regulamentar"
+    },
+    {
+      "id": 1102,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Corte de ervas em passeios"
+    },
+    {
+      "id": 460,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Desbaratização na via pública ou coletores"
+    },
+    {
+      "id": 465,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Desratização na via pública ou coletores"
+    },
+    {
+      "id": 97,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Entulhos, objetos volumosos, resíduos de jardim ou perigosos abandonados na via pública"
+    },
+    {
+      "id": 445,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Falta de despejo do contentor de pequena capacidade (2 rodas) ou sacos (municipais)"
+    },
+    {
+      "id": 98,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Grafitis"
+    },
+    {
+      "id": 99,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Insalubridade em propriedades ou terrenos"
+    },
+    {
+      "id": 415,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Lavagem de ecoponto ou vidrão"
+    },
+    {
+      "id": 101,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Limpeza da via pública (Despejo de papeleira, varredura e lavagem da via pública)"
+    },
+    {
+      "id": 104,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Limpeza de dejetos caninos"
+    },
+    {
+      "id": 430,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Outras situações de sacos, pilhões, fitas ou papeleiras"
+    },
+    {
+      "id": 266,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de apoio a evento"
+    },
+    {
+      "id": 435,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de autorização para manter contentor na via pública"
+    },
+    {
+      "id": 458,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de contentor de média capacidade (4 rodas)"
+    },
+    {
+      "id": 459,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de contentor de pequena capacidade (2 rodas)"
+    },
+    {
+      "id": 426,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de despejo de contentor coletivo (4 rodas)"
+    },
+    {
+      "id": 414,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de despejo de ecoponto ou vidrão"
+    },
+    {
+      "id": 440,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de despejo de pilhão"
+    },
+    {
+      "id": 416,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de Instalação de ecoponto ou vidrão"
+    },
+    {
+      "id": 433,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de integração em recolha seletiva"
+    },
+    {
+      "id": 422,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de integração na remoção de resíduos orgânicos"
+    },
+    {
+      "id": 427,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de lavagem de contentor coletivo"
+    },
+    {
+      "id": 424,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de lavagem de contentor para resíduos orgânicos"
+    },
+    {
+      "id": 429,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de papeleira"
+    },
+    {
+      "id": 438,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de pilhão"
+    },
+    {
+      "id": 456,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de retirada ou devolução de contentor de média capacidade (4 rodas)"
+    },
+    {
+      "id": 437,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Pedido de sacos para resíduos"
+    },
+    {
+      "id": 265,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Reclamações no âmbito da recolha diária de resíduos sólidos urbanos"
+    },
+    {
+      "id": 258,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Remoção-Jardins-Pedido de recolha"
+    },
+    {
+      "id": 256,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Remoção-Monstros-Pedido de recolha"
+    },
+    {
+      "id": 257,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Remoção-RCD-Pedido de recolha"
+    },
+    {
+      "id": 259,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Remoção Seletivas - Remoção pontual de papel/cartão"
+    },
+    {
+      "id": 55,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Resíduos em torno de ecoponto e vidrões"
+    },
+    {
+      "id": 262,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Sacos ou outros lixos abandonados"
+    },
+    {
+      "id": 442,
+      "area_ocorrencia_id": 10,
+      "area": "Higiene Urbana",
+      "descricao": "Substituição ou reparação de ecoponto, vidrão ou ecoilha danificados"
+    }
+  ],
+  "coordinate_conversion": {
+    "note": "WGS84 (4326) -> PT-TM06 (3763). Use proj4 locally. Do NOT proxy the portal's forward GeometryServer call.",
+    "proj4_def": "+proj=tmerc +lat_0=39.6682583333333 +lon_0=-8.13310833333333 +k=1 +x_0=0 +y_0=0 +ellps=GRS80 +towgs84=0,0,0,0,0,0,0 +units=m +no_defs",
+    "reference_pair": {
+      "_note": "Praça do Comércio, a public square, chosen so the reference identifies nothing.",
+      "wgs84": {
+        "lon": -9.1364,
+        "lat": 38.70757
+      },
+      "epsg3763": {
+        "x": -87269.1457760187,
+        "y": -106176.89242727536
+      },
+      "source": "GeometryServer project, inSR=3763 outSR=4326, NO transformation param",
+      "proj4_agreement": "exact — sub-millimetre"
+    },
+    "portal_forward_call_is_buggy": {
+      "observed": "GeometryServer project inSR=4326 outSR=3763 with transformation=108153&transformForward=false",
+      "input": {
+        "lon": -9.1364,
+        "lat": 38.70757
+      },
+      "portal_output": {
+        "x": -87343.71158296135,
+        "y": -106263.59125521514
+      },
+      "proj4_output": {
+        "x": -87269.1457760187,
+        "y": -106176.89242727536
+      },
+      "offset_metres": 114.4,
+      "shift": {
+        "dx": -74.57,
+        "dy": -86.7
+      },
+      "evidence": [
+        "The same dx/dy was measured at a second location several kilometres away, so it is a constant datum shift across the city, not position-dependent error.",
+        "At the original capture site the shifted point was the exact centre of the Export Web Map extent that followed it, i.e. it is what the picker centred on.",
+        "proj4's output landed 28.6 m from the building the report was filed against; the portal's landed 122.5 m away."
+      ],
+      "conclusion": "The spurious datum shift on the forward call is why the map picker centres in the wrong place. Never reproduce it."
+    }
+  },
+  "getGeoAttributes_response_shape": {
+    "_shape_note": "morada and nearBy are ARRAYS. In the capture: morada had 1 entry, nearBy had 89. Both are shown below as single-element arrays.",
+    "morada": [
+      {
+        "_note": "SYNTHETIC ADDRESS. idtipo \"2\" is a building match. A point on the roadway instead returns idtipo \"8\" with designacao + cod_via and NO morada field.",
+        "objectid": 100000,
+        "cod_sig": "1000000000000",
+        "idtipo": "2",
+        "nprincip": "0",
+        "designacao": null,
+        "morada": "Rua Exemplo, 210",
+        "codlocal_todos": "00000",
+        "moradas_todas": "Rua Exemplo, 210",
+        "freguesia": "Freguesia Exemplo",
+        "usr_add": "<redacted — CML staff username>",
+        "dtm_add": 1108080000000,
+        "usr_upd": "<redacted — CML staff username>",
+        "dtm_upd": 1335689789000,
+        "origem": "Existente",
+        "area_m2": 134.96,
+        "perimetro": 50.34,
+        "st_area_shape_": 134.95834581,
+        "st_length_shape_": 50.33566224,
+        "shape": {
+          "type": "geometry",
+          "value": "0103000020B30E00000100000009000000007D3F353D10F5C000D6C56D9792F9C0C0A3703DD30FF5C0801B0DE0DF92F9C080900F7A2710F5C0008E75715B93F9C0C0EEC9C3DB10F5C000143FC6E292F9C0803D0AD78A10F5C080F5B9DA6292F9C0C0F1D24D6310F5C080D8F0F47D92F9C0809999994E10F5C0001A51DA6292F9C00083C0CA2A10F5C0001A51DA7A92F9C0007D3F353D10F5C000D6C56D9792F9C0"
+        },
+        "objectid_source": 100000
+      }
+    ],
+    "freguesia": "124",
+    "freguesia_nome": "Freguesia Exemplo",
+    "PFM": "-1",
+    "UIT": "58",
+    "EVENE": "-1",
+    "COD_LOCAL": "00000",
+    "nearBy": [
+      {
+        "_note": "SYNTHETIC SAMPLE. Field names are real and are the point of this block; every value is invented.",
+        "_pii_warning": "This response carries fields identifying whoever filed each nearby occurrence. Strip them at the client boundary; never log or cache them. See stripNearBy in core/geo.ts.",
+        "objectid": 1000000,
+        "geo_x": -87230.1457760187,
+        "geo_y": -106124.89242727536,
+        "cod_sig": "1000000",
+        "idtipo": "9090",
+        "cod_sig_original": null,
+        "idtipo_original": null,
+        "id": 1000000,
+        "numero": "OCO/00000/2000",
+        "requerente": "<stripped by client — reporter full name>",
+        "email": "<stripped by client — reporter email>",
+        "local": "Rua Exemplo 1, 1000-000 Lisboa, Portugal",
+        "npolicia": null,
+        "andar": null,
+        "referencia": "junto ao exemplo",
+        "descricao": "<free-text description written by the reporter>",
+        "tipo": "Sacos ou outros lixos abandonados",
+        "tipo_id": 262,
+        "criador_id": 999999,
+        "interna": -1,
+        "geo_pfm": -1,
+        "geo_area_gestao_divisao_id": 58,
+        "geo_freguesia_id": "124",
+        "geo_estruturante": -1,
+        "geo_codlocal": "34311",
+        "shape": {
+          "type": "geometry",
+          "value": "0101000020B30E0000504DD5EA9F14F5C0011319EA4A91F9C0"
+        },
+        "area": "Higiene Urbana",
+        "area_oco_id": 10,
+        "freg_descricao": "Freguesia Exemplo",
+        "state": "Resolvido",
+        "state_sigla": "RS",
+        "a_ser_seguida": null,
+        "logedUser": "<stripped by client — authenticated user email>",
+        "naminharua_estado": "Resolvido"
+      }
+    ]
+  },
+  "submit_obj_verified": {
+    "_note": "SYNTHETIC VALUES, REAL STRUCTURE. The two quirks are as captured and must be preserved: cod_sig and id_tipo are sent EMPTY while the real values ride in cod_sig_original / idtipo_original; and n_pol is the house number split off the end of morada INCLUDING its leading space, with morada left whole.",
+    "tipo_ocorrencia_id": 262,
+    "descricao": "<free-text description written by the reporter>",
+    "referencia": "",
+    "geo": {
+      "freguesia_id": 121,
+      "pfm": "-1",
+      "uit": "59",
+      "estruturante": "-1",
+      "cod_sig": "",
+      "id_tipo": "",
+      "morada": "Rua Exemplo, 210",
+      "n_pol": " 210",
+      "lon": -9.1364,
+      "lat": 38.70757,
+      "X": -87269.1457760187,
+      "Y": -106176.89242727536,
+      "freguesia_nome": "Freguesia Exemplo",
+      "cod_sig_original": "1000000000000",
+      "idtipo_original": "2",
+      "cod_local": "00000"
+    }
+  },
+  "wadl_source": "application.wadl (Jersey 2.10.4, simplified: user+core only). Full surface at ?detail=true not fetched.",
+  "endpoints": [
+    {
+      "method": "POST",
+      "path": "/ocorrencias",
+      "id": "newOcoMpJson",
+      "note": "Submit occurrence (multipart obj+files). VERIFIED.",
+      "verified": true
+    },
+    {
+      "method": "POST",
+      "path": "/ocorrencias/pesquisa-desktop",
+      "id": "search",
+      "params": {
+        "header": [
+          "Content-Range"
+        ]
+      },
+      "note": "Search occurrences. Not implemented — returns bulk per-occurrence data this client has no use for."
+    },
+    {
+      "method": "POST",
+      "path": "/ocorrencias/exportar-pesquisa",
+      "id": "searchExportar",
+      "params": {
+        "query": [
+          "dto"
+        ]
+      },
+      "note": "Export search to text/plain. Not implemented — no use case here."
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/getGeoAttributes",
+      "id": "getGeoAttributes",
+      "params": {
+        "query": [
+          "x (EPSG:3763)",
+          "y (EPSG:3763)",
+          "ocoTipo (int)"
+        ]
+      },
+      "note": "Resolve geo attrs for submit. Response includes nearBy[] carrying reporter-identifying fields — strip at the boundary. VERIFIED.",
+      "verified": true
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/my",
+      "id": "myOcos",
+      "params": {
+        "query": [
+          "sort",
+          "page",
+          "pageSize",
+          "fulltext",
+          "format"
+        ],
+        "header": [
+          "Content-Range"
+        ]
+      },
+      "note": "My occurrences. NB the working path has no trailing slash (portal's own /my/?... 404s)."
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/my/followed",
+      "id": "mySeguidas",
+      "note": "Occurrences I follow."
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/{id}/comentarios",
+      "id": "getComentarios",
+      "params": {
+        "query": [
+          "page=1",
+          "pageSize=16"
+        ]
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/ocorrencias/{id}/comentarios",
+      "id": "addComentario"
+    },
+    {
+      "method": "DELETE",
+      "path": "/ocorrencias/{id}/comentarios/{comid}",
+      "id": "deleteComentario"
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/{id}/fotos",
+      "id": "getOcoFotos",
+      "params": {
+        "query": [
+          "fase"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/{id}/fotos/{fotoId}",
+      "id": "showFoto",
+      "params": {
+        "query": [
+          "resize=N",
+          "att=N"
+        ]
+      },
+      "note": "Binary image."
+    },
+    {
+      "method": "POST",
+      "path": "/ocorrencias/{id}/seguir",
+      "id": "seguir",
+      "note": "Follow. DELETE to unfollow."
+    },
+    {
+      "method": "DELETE",
+      "path": "/ocorrencias/{id}/seguir",
+      "id": "naoSeguir"
+    },
+    {
+      "method": "POST",
+      "path": "/ocorrencias/{geo_codsig}/seguir-mapa",
+      "id": "seguirMapa",
+      "note": "Follow by geo codsig. DELETE to unfollow."
+    },
+    {
+      "method": "DELETE",
+      "path": "/ocorrencias/{geo_codsig}/seguir-mapa",
+      "id": "naoSeguirMapa"
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/{id}/can-ask-reactivacao",
+      "id": "canAskReactivacao"
+    },
+    {
+      "method": "GET",
+      "path": "/ocorrencias/{id}/pedido-reactivacao",
+      "id": "getPedidoReactivacao",
+      "params": {
+        "query": [
+          "page=1",
+          "pageSize=16"
+        ]
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/ocorrencias/{id}/ask-reactivacao",
+      "id": "askReactivacao",
+      "note": "Ask to reopen a closed occurrence."
+    },
+    {
+      "method": "GET",
+      "path": "/utilizador",
+      "id": "getOne",
+      "note": "Current user. Good auth smoke-test target. VERIFIED shape (contacto/email/nome).",
+      "verified": true
+    },
+    {
+      "method": "PUT",
+      "path": "/utilizador",
+      "id": "update",
+      "note": "Update profile."
+    },
+    {
+      "method": "GET",
+      "path": "/utilizador/notificacoes",
+      "id": "getNotificacoes",
+      "params": {
+        "query": [
+          "page=1",
+          "pageSize=16",
+          "lidas=Z"
+        ]
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/utilizador/notificacoes/{id}/lida",
+      "id": "readNotificacao",
+      "note": "Mark read. DELETE marks unread."
+    },
+    {
+      "method": "DELETE",
+      "path": "/utilizador/notificacoes/{id}/lida",
+      "id": "unreadNotificacao"
+    },
+    {
+      "method": "DELETE",
+      "path": "/utilizador/notificacoes/{id}",
+      "id": "deleteNotificacao"
+    },
+    {
+      "method": "POST",
+      "path": "/ficheiro-temp",
+      "id": "newTmpFileMp",
+      "note": "Temp file upload (field ocoNewTmpFile) → bare int id. Likely SKIPPABLE for submit. VERIFIED.",
+      "verified": true
+    },
+    {
+      "method": "GET",
+      "path": "/ficheiro-temp/{id}",
+      "id": "getTmpFile",
+      "note": "Retrieve temp file."
+    },
+    {
+      "method": "GET",
+      "path": "/areas-ocorrencia",
+      "id": "getAll",
+      "params": {
+        "query": [
+          "sort"
+        ]
+      },
+      "note": "12 areas. Strip inlined base64 icons (binario/filename/content_type). VERIFIED.",
+      "verified": true
+    },
+    {
+      "method": "GET",
+      "path": "/areas-ocorrencia/{id}",
+      "id": "getOneArea"
+    },
+    {
+      "method": "GET",
+      "path": "/areas-ocorrencia/{id}/tipos-ocorrencia",
+      "id": "getAllByArea",
+      "params": {
+        "query": [
+          "sort"
+        ]
+      },
+      "note": "Types within an area. VERIFIED (area 10).",
+      "verified": true
+    },
+    {
+      "method": "GET",
+      "path": "/areas-ocorrencia/{id}/foto",
+      "id": "getImage",
+      "note": "Area icon (image/*)."
+    },
+    {
+      "method": "GET",
+      "path": "/metricas/ocorrencias-estado",
+      "id": "ocosByEstado",
+      "params": {
+        "query": [
+          "limit=5"
+        ]
+      },
+      "note": "Aggregate stats — no PII."
+    },
+    {
+      "method": "GET",
+      "path": "/metricas/top5-areas",
+      "id": "topAreas",
+      "params": {
+        "query": [
+          "limit=5"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/metricas/top5-tipos",
+      "id": "topTipos",
+      "params": {
+        "query": [
+          "limit=5"
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/metricas/distribuicao-geografica",
+      "id": "distGeo"
+    },
+    {
+      "method": "GET",
+      "path": "/eu",
+      "id": "euGet",
+      "note": "Purpose unconfirmed — possibly session/identity echo."
+    }
+  ]
+}

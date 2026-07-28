@@ -1,0 +1,55 @@
+# ---------------------------------------------------------------- secrets --
+# Portal credentials. .env.example is the only one that may be committed.
+.env
+.env.*
+!.env.example
+
+# Cached session cookie — a bearer credential. .cache/ is the default location,
+# but NMR_CACHE_DIR can point elsewhere, so the file is also ignored by name.
+.cache/
+session.json
+**/session.json
+
+# Generic secret material, in case anything is ever added.
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ------------------------------------------------------------------- data --
+# HAR captures. These contain live session data and personal data from API
+# responses. Never commit one.
+*.har
+*.har.gz
+*.harx
+
+# Personal working notes, kept local.
+HANDOFF.md
+
+# Photos attached to reports. Camera images carry GPS EXIF and often show
+# someone's home or plate; keep them out of the repo by convention. Add
+# deliberate fixtures with `git add -f`.
+photos/
+samples/
+IMG_*.jpg
+IMG_*.jpeg
+IMG_*.heic
+
+# Command output can echo resolved addresses and nearby-occurrence data.
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-error.log*
+
+# ------------------------------------------------------------------ build --
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+.nyc_output/
+
+# -------------------------------------------------------------------- os ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
