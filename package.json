@@ -5,7 +5,8 @@
   "type": "module",
   "private": true,
   "bin": {
-    "nmr": "./dist/cli.js"
+    "nmr": "./dist/cli.js",
+    "nmr-mcp": "./dist/mcp.js"
   },
   "engines": {
     "node": ">=22"
@@ -13,12 +14,15 @@
   "scripts": {
     "build": "tsc",
     "nmr": "node --env-file-if-exists=.env src/cli.ts",
+    "mcp": "node --env-file-if-exists=.env src/mcp.ts",
     "test": "node --env-file-if-exists=.env --test test/*.test.ts",
     "docs:categories": "node --env-file-if-exists=.env scripts/gen-categories.ts",
     "typecheck": "tsc -p tsconfig.check.json"
   },
   "dependencies": {
-    "proj4": "^2.19.10"
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "proj4": "^2.19.10",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",

@@ -49,6 +49,53 @@ a work order for a council worker. The dry run prints the fully resolved payload
 — the resolved address, freguesia, projected coordinates, and any open reports
 of the same type within 50 m — so you can check it before anything is sent.
 
+## MCP server
+
+The same `core/` is exposed to models over MCP:
+
+```sh
+npm run mcp                  # stdio, the default
+MCP_TRANSPORT=http npm run mcp   # streamable HTTP on 127.0.0.1:8598
+```
+
+| tool | |
+|---|---|
+| `list_occurrence_types` | read-only; matches Portuguese and English |
+| `find_nearby_occurrences` | read-only; **requires** an occurrence type |
+| `get_occurrence_status` | read-only; this account's reports |
+| `report_occurrence` | files a real work order — two-call confirm |
+
+**`report_occurrence` takes two calls.** The first resolves everything, returns
+the full payload plus a `confirmation_token`, and submits nothing. The second,
+carrying that token, submits. A `confirm: true` parameter would be weaker — a
+model that has decided to file just passes `true` and nothing has been
+confirmed by anyone; a token it cannot predict forces a round trip that puts
+the resolved address, the freguesia and any nearby duplicates in front of the
+user first. Tokens are single-use (so a retry cannot double-file), expire after
+10 minutes, are scoped to one MCP session, and carry the resolved payload
+itself — what gets filed is what was approved, not a re-resolution that might
+have drifted.
+
+That gate makes an *accidental* single-call submission impossible and forces
+the preview into the transcript. It cannot by itself make a human read it: a
+model may make both calls in one turn. Where the client supports **MCP
+elicitation**, the server additionally asks it to prompt the user before
+submitting, which is the closest thing the protocol has to the CLI's TTY
+prompt. It fails closed — if a client advertises elicitation and then errors,
+nothing is filed. Set `NMR_MCP_ELICIT=off` to rely on the token gate alone.
+
+**Photos are read from one directory only.** Set `NMR_PHOTO_DIR` to the folder
+holding them; paths resolving outside it are refused, symlinks included, and
+attachments are disabled entirely when it is unset. The CLI takes whatever path
+a human types, which is fine — they picked it. A path a *model* chose is a
+different question when the bytes go to a government server, and the extension
+check in `loadPhoto` only stops the most obvious cases.
+
+`find_nearby_occurrences` requires an occurrence type because the portal scopes
+results to one: an empty list means "no reports of this type here", never "this
+location is fine". The CLI's default of type 262 is deliberately not carried
+over — it would manufacture exactly that false conclusion.
+
 ## Verification status
 
 Confirmed against the live portal:
@@ -109,10 +156,15 @@ src/
     submit.ts      multipart build, POST /ocorrencias
     types.ts
   cli.ts         thin wrapper
+  mcp.ts         thin wrapper — tool definitions, transports
+  mcp/
+    confirm.ts     two-call submit gate (tokens)
+    photos.ts      photo path allowlist
 ```
 
-`core/` is usable standalone. The CLI is argument plumbing over it; nothing that
-builds a request belongs outside `core/`.
+`core/` is usable standalone. The CLI and the MCP server are both plumbing over
+it; nothing that builds a request belongs outside `core/`. `mcp/` holds the
+protocol-side policy that needs its own tests but has no business in `core/`.
 
 ## The coordinate bug
 
@@ -160,7 +212,17 @@ no identifying field survives it, and that no email-like string does either.
 **If you extend this client, keep that boundary.** Do not add a "raw" or
 "verbose" passthrough, and be especially careful with anything that persists
 responses — an MCP tool returning unstripped data would put other people's
-details into a model transcript.
+details into a model transcript, where they persist far beyond the request that
+fetched them.
+
+The MCP server adds a second boundary for that reason: `projectNearBy` in
+`src/mcp.ts` lists the fields it emits explicitly, so a field appearing
+upstream cannot ride along by accident, and `projectMine` does the same for
+this account's own reports (`MyOccurrence` carries an index signature, so those
+rows arrive with whatever the portal chooses to send). A regression test runs a
+PII-bearing row through the whole path — portal shape, `stripNearBy`,
+`projectNearBy` — and asserts no identifying field and no email-like string
+survives.
 
 Two endpoints are deliberately **not** implemented:
 `POST /ocorrencias/pesquisa-desktop` and `POST /ocorrencias/exportar-pesquisa`.
@@ -212,4 +274,10 @@ leave them alone.
 npm run typecheck    # src + tests
 npm test             # offline regression tests, no network or credentials
 npm run nmr -- types --search lixo    # run from src/ without building
+npm run mcp                           # MCP server over stdio
 ```
+
+`npm test` covers the MCP surface too: that a report cannot be filed without a
+token, that tokens are single-use, session-scoped and expiring, that photo
+paths cannot escape `NMR_PHOTO_DIR`, and that no reporter name or email
+survives into a tool result.
