@@ -56,7 +56,9 @@ Confirmed against the live portal:
 - **Auth** is a single `JSESSIONID` cookie. `POST /gopiv2/login.jsp` with
   `username`/`password`/`provider=AD` establishes it; no CSRF token, no
   `Authorization` header. The session persists to `.cache/session.json` (0600)
-  and is reused until it 401s.
+  and is reused until it 401s. A cached cookie was still accepted **109 minutes**
+  after login, so sessions are not short-lived; `getSession()` re-authenticates
+  transparently whenever one does lapse.
 - **Taxonomy** — 127 types across all 12 areas, fetched in 13 requests. The
   711 KB areas payload caches to 30 KB once the inlined icons are stripped.
 - **Geo** — a known coordinate resolves to the expected street address, and the
@@ -80,6 +82,19 @@ Settled by that submission:
   No multipart library is needed.
 - **6.8 MB across two photos uploaded fine**, so the 4.8 MB of the original
   capture is not near any limit.
+
+### Known unverified
+
+- **The street-match submit shape.** When a coordinate lands on the roadway
+  rather than a building, the payload carries `cod_via` in `cod_sig_original`
+  and `"8"` in `idtipo_original`, with an empty `n_pol`. That mapping is
+  inferred by analogy with the building case and has never been submitted. It is
+  not an edge case — potholes, street lighting, road markings and drains are all
+  inherently about the street, so anyone standing at the problem will hit it.
+  `resolveLocation` sets `streetMatch` and a warning; treat a success there as
+  unproven until one has actually been filed.
+- **HEIC upload.** Warned about and never attempted, since converting to JPEG is
+  strictly safer.
 
 ## Architecture
 
@@ -166,6 +181,14 @@ leave them alone.
 - **`nearBy` is scoped to the requested occurrence type.** The same coordinate
   returns 90 entries for type 262 and 0 for type 646. It is not a general
   "what's nearby" feed, so an empty result does not mean the area is clear.
+- **Descriptions are capped at 2000 characters**, enforced client-side. The
+  portal's own textarea is `maxlength="2048"` but its placeholder says 2000; the
+  lower figure is used because server-side truncation would be silent.
+- **Only JPEG is confirmed to work** for photos. PNG, GIF and WebP are accepted
+  by `loadPhoto` with a warning; HEIC — the iPhone default — gets a louder one,
+  since the portal's own uploader only ever receives browser-transcoded images
+  and council staff may not be able to open a HEIC even if it stores. Convert
+  first: `sips -s format jpeg IMG_1234.HEIC --out IMG_1234.jpg`.
 - Photo GPS is where the photographer stood, not where the problem is. Standing
   in the road to photograph a pavement resolves to the street, not the building.
 - Two quirks in the submit payload are intentional and verified: `cod_sig` and
